@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=3b83ef96387f14655fc854ddc3c6bd57"
 PV = "1.0.31.5"
 PR = "r0"
 
-SRCREV_devicesettings = "fc0c3e040d4968bcf235913d32a6054b9c48158e"
+SRCREV_devicesettings = "22c744d38b3790259669fe8adb3ceb2bdf40c3a1"
 SRC_URI = "${CMF_GITHUB_ROOT}/devicesettings;${CMF_GITHUB_SRC_URI_SUFFIX};name=devicesettings"
 
 # devicesettings is not a 'generic' component, as some of its source
